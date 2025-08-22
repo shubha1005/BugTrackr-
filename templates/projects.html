@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2 class="mb-3">Projects</h2>
+<ul class="list-group">
+    {% for project in projects %}
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+            <a href="/projects/{{ project['_id'] }}/view">
+                {{ project['name'] }}
+            </a>
+            <span class="badge bg-primary rounded-pill">
+                {{ project['team_members']|length }} members
+            </span>
+        </li>
+    {% endfor %}
+</ul>
+{% endblock %}

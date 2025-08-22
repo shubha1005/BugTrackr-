@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Bugs</h2>
+<ul class="list-group">
+    {% for bug in bugs %}
+        <li class="list-group-item">
+            <strong>{{ bug['title'] }}</strong> - {{ bug['status'] }} (Priority: {{ bug['priority'] }})
+        </li>
+    {% endfor %}
+</ul>
+{% endblock %}

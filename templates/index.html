@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center mt-5">
+    <h1 class="mb-4">🚀 Bug Tracker</h1>
+    <p class="lead">Choose a module to manage</p>
+
+    <div class="d-flex justify-content-center gap-4 mt-4">
+        <a href="/projects/view" class="btn btn-primary btn-lg">📂 Projects</a>
+        <a href="/bugs/view" class="btn btn-danger btn-lg">🐞 Bugs</a>
+        <a href="/users/view" class="btn btn-success btn-lg">👤 Users</a>
+    </div>
+</div>
+{% endblock %}

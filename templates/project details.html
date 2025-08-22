@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>{{ project['name'] }}</h2>
+<p><strong>Repo:</strong> <a href="{{ project['repo_url'] }}">{{ project['repo_url'] }}</a></p>
+
+<h4>Team Members</h4>
+<ul>
+    {% for member in project['team_members'] %}
+        <li>{{ member['name'] }} ({{ member['role'] }})</li>
+    {% endfor %}
+</ul>
+
+<a href="/bugs?project_id={{ project['_id'] }}" class="btn btn-sm btn-primary mt-3">View Bugs</a>
+{% endblock %}
